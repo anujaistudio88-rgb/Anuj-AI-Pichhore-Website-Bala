@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anujaistudio88-rgb.github.io/Anuj-AI-Pichhore-Website-Bala/sitemap.xml
